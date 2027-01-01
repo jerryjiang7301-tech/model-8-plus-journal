@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 714" width="1120" height="714" role="img">
+  <title>Model 8+ and Model 8 vs QQQ | Historical simulation</title>
+  <desc>Growth from 100 in July to December 2026. Four samples per month. Lower bars show the worst daily drawdown in each month, measured from the running peak.</desc>
+  <rect width="1120" height="714" fill="#ffffff" />
+  <g font-family="Arial, Helvetica, sans-serif" style="font-variant-numeric:tabular-nums">
+    <text x="32.00" y="41.00" fill="#162d3d" font-weight="700" font-size="26" text-anchor="start">Growth of 100</text>
+    <text x="1086.00" y="40.00" fill="#516979" font-weight="700" font-size="16" text-anchor="end">HISTORICAL SIMULATION   /   JUL - DEC 2026</text>
+    <text x="32.00" y="74.00" fill="#516979" font-weight="400" font-size="17" text-anchor="start">Net of modeled costs</text>
+    <line x1="614.00" y1="68.00" x2="648.00" y2="68.00" stroke="#007767" stroke-width="4" stroke-dasharray="none" />
+    <text x="658.00" y="74.00" fill="#007767" font-weight="700" font-size="17" text-anchor="start">Model 8+</text>
+    <line x1="800.00" y1="68.00" x2="834.00" y2="68.00" stroke="#87522a" stroke-width="3" stroke-dasharray="none" />
+    <text x="844.00" y="74.00" fill="#87522a" font-weight="700" font-size="17" text-anchor="start">Model 8</text>
+    <line x1="982.00" y1="68.00" x2="1016.00" y2="68.00" stroke="#4e648e" stroke-width="3" stroke-dasharray="7 4" />
+    <text x="1026.00" y="74.00" fill="#4e648e" font-weight="700" font-size="17" text-anchor="start">QQQ</text>
+    <line x1="86.00" y1="103.00" x2="86.00" y2="390.00" stroke="#eff3f6" stroke-width="1" stroke-dasharray="none" />
+    <text x="157.84" y="417.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Jul</text>
+    <line x1="229.69" y1="103.00" x2="229.69" y2="390.00" stroke="#eff3f6" stroke-width="1" stroke-dasharray="none" />
+    <text x="298.27" y="417.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Aug</text>
+    <line x1="366.84" y1="103.00" x2="366.84" y2="390.00" stroke="#eff3f6" stroke-width="1" stroke-dasharray="none" />
+    <text x="435.42" y="417.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Sep</text>
+    <line x1="504.00" y1="103.00" x2="504.00" y2="390.00" stroke="#eff3f6" stroke-width="1" stroke-dasharray="none" />
+    <text x="575.84" y="417.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Oct</text>
+    <line x1="647.69" y1="103.00" x2="647.69" y2="390.00" stroke="#eff3f6" stroke-width="1" stroke-dasharray="none" />
+    <text x="713.00" y="417.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Nov</text>
+    <line x1="778.31" y1="103.00" x2="778.31" y2="390.00" stroke="#eff3f6" stroke-width="1" stroke-dasharray="none" />
+    <text x="850.16" y="417.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Dec</text>
+    <line x1="86.00" y1="382.00" x2="922.00" y2="382.00" stroke="#dbe4eb" stroke-width="1" stroke-dasharray="none" />
+    <text x="70.00" y="388.00" fill="#516979" font-weight="400" font-size="17" text-anchor="end">80</text>
+    <line x1="86.00" y1="315.75" x2="922.00" y2="315.75" stroke="#dbe4eb" stroke-width="1" stroke-dasharray="none" />
+    <text x="70.00" y="321.75" fill="#516979" font-weight="400" font-size="17" text-anchor="end">90</text>
+    <line x1="86.00" y1="249.50" x2="922.00" y2="249.50" stroke="#a2b2bd" stroke-width="1.4" stroke-dasharray="none" />
+    <text x="70.00" y="255.50" fill="#516979" font-weight="400" font-size="17" text-anchor="end">100</text>
+    <line x1="86.00" y1="183.25" x2="922.00" y2="183.25" stroke="#dbe4eb" stroke-width="1" stroke-dasharray="none" />
+    <text x="70.00" y="189.25" fill="#516979" font-weight="400" font-size="17" text-anchor="end">110</text>
+    <line x1="86.00" y1="117.00" x2="922.00" y2="117.00" stroke="#dbe4eb" stroke-width="1" stroke-dasharray="none" />
+    <text x="70.00" y="123.00" fill="#516979" font-weight="400" font-size="17" text-anchor="end">120</text>
+    <polyline points="86.00,249.50 125.19,255.53 164.38,280.89 197.03,290.97 229.69,287.56 268.88,257.71 301.53,249.54 334.19,270.92 366.84,261.44 406.03,261.85 438.69,272.37 471.34,238.57 504.00,239.88 543.19,232.78 582.38,267.11 615.03,272.01 647.69,284.65 680.34,315.90 713.00,294.28 745.66,359.19 778.31,314.03 817.50,321.68 856.69,331.49 889.34,295.60 922.00,309.02" fill="none" stroke="#4e648e" stroke-width="3" stroke-dasharray="9 6" stroke-linejoin="round" />
+    <circle cx="922" cy="309.02" r="5.5" fill="#4e648e" />
+    <text x="940.00" y="315.02" fill="#4e648e" font-weight="600" font-size="16" text-anchor="start">QQQ</text>
+    <text x="1086.00" y="315.02" fill="#4e648e" font-weight="700" font-size="18" text-anchor="end">-8.98%</text>
+    <polyline points="86.00,249.50 125.19,247.04 164.38,289.07 197.03,308.61 229.69,261.74 268.88,218.43 301.53,126.47 334.19,299.64 366.84,253.45 406.03,156.70 438.69,300.61 471.34,211.00 504.00,207.52 543.19,214.50 582.38,218.34 615.03,224.03 647.69,167.18 680.34,172.41 713.00,164.79 745.66,178.57 778.31,166.38 817.50,171.96 856.69,194.99 889.34,229.40 922.00,241.83" fill="none" stroke="#87522a" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" />
+    <circle cx="922" cy="241.83" r="5.5" fill="#87522a" />
+    <text x="940.00" y="247.83" fill="#87522a" font-weight="600" font-size="16" text-anchor="start">Model 8</text>
+    <text x="1086.00" y="247.83" fill="#87522a" font-weight="700" font-size="18" text-anchor="end">+1.16%</text>
+    <polyline points="86.00,249.50 125.19,247.04 164.38,289.07 197.03,271.49 229.69,286.16 268.88,245.35 301.53,169.88 334.19,246.19 366.84,216.07 406.03,171.51 438.69,238.15 471.34,165.73 504.00,162.09 543.19,169.78 582.38,174.09 615.03,180.15 647.69,119.74 680.34,125.37 713.00,117.16 745.66,131.86 778.31,118.79 817.50,124.78 856.69,149.37 889.34,186.18 922.00,202.05" fill="none" stroke="#007767" stroke-width="4.2" stroke-dasharray="none" stroke-linejoin="round" />
+    <circle cx="922" cy="202.05" r="5.5" fill="#007767" />
+    <text x="940.00" y="208.05" fill="#007767" font-weight="600" font-size="16" text-anchor="start">Model 8+</text>
+    <text x="1086.00" y="208.05" fill="#007767" font-weight="700" font-size="18" text-anchor="end">+7.16%</text>
+    <line x1="32.00" y1="445.00" x2="1088.00" y2="445.00" stroke="#dbe4eb" stroke-width="1" stroke-dasharray="none" />
+    <text x="32.00" y="484.00" fill="#162d3d" font-weight="700" font-size="23" text-anchor="start">Drawdown from peak</text>
+    <text x="1086.00" y="483.00" fill="#516979" font-weight="400" font-size="17" text-anchor="end">Worst daily close in each month</text>
+    <line x1="86.00" y1="513.00" x2="922.00" y2="513.00" stroke="#dbe4eb" stroke-width="1" stroke-dasharray="none" />
+    <text x="70.00" y="518.00" fill="#516979" font-weight="400" font-size="16" text-anchor="end">0%</text>
+    <line x1="86.00" y1="580.50" x2="922.00" y2="580.50" stroke="#dbe4eb" stroke-width="1" stroke-dasharray="none" />
+    <text x="70.00" y="585.50" fill="#516979" font-weight="400" font-size="16" text-anchor="end">-20%</text>
+    <line x1="86.00" y1="648.00" x2="922.00" y2="648.00" stroke="#dbe4eb" stroke-width="1" stroke-dasharray="none" />
+    <text x="70.00" y="653.00" fill="#516979" font-weight="400" font-size="16" text-anchor="end">-40%</text>
+    <rect x="121.84" y="513" width="20" height="64.27" fill="#007767" />
+    <rect x="147.84" y="513" width="20" height="102.94" fill="#87522a" />
+    <rect x="173.84" y="513" width="20" height="31.53" fill="#4e648e" />
+    <text x="157.84" y="681.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Jul</text>
+    <rect x="262.27" y="513" width="20" height="34.70" fill="#007767" />
+    <rect x="288.27" y="513" width="20" height="74.40" fill="#87522a" />
+    <rect x="314.27" y="513" width="20" height="13.80" fill="#4e648e" />
+    <text x="298.27" y="681.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Aug</text>
+    <rect x="399.42" y="513" width="20" height="31.07" fill="#007767" />
+    <rect x="425.42" y="513" width="20" height="74.84" fill="#87522a" />
+    <rect x="451.42" y="513" width="20" height="12.69" fill="#4e648e" />
+    <text x="435.42" y="681.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Sep</text>
+    <rect x="539.84" y="513" width="20" height="20.29" fill="#007767" />
+    <rect x="565.84" y="513" width="20" height="44.79" fill="#87522a" />
+    <rect x="591.84" y="513" width="20" height="30.73" fill="#4e648e" />
+    <text x="575.84" y="681.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Oct</text>
+    <rect x="677.00" y="513" width="20" height="6.34" fill="#007767" />
+    <rect x="703.00" y="513" width="20" height="22.38" fill="#87522a" />
+    <rect x="729.00" y="513" width="20" height="67.18" fill="#4e648e" />
+    <text x="713.00" y="681.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Nov</text>
+    <rect x="814.16" y="513" width="20" height="37.02" fill="#007767" />
+    <rect x="840.16" y="513" width="20" height="49.56" fill="#87522a" />
+    <rect x="866.16" y="513" width="20" height="59.15" fill="#4e648e" />
+    <text x="850.16" y="681.00" fill="#516979" font-weight="600" font-size="17" text-anchor="middle">Dec</text>
+    <text x="944.00" y="519.00" fill="#162d3d" font-weight="700" font-size="16" text-anchor="start">Period low</text>
+    <text x="944.00" y="552.00" fill="#007767" font-weight="600" font-size="16" text-anchor="start">Model 8+</text>
+    <text x="1086.00" y="552.00" fill="#007767" font-weight="700" font-size="17" text-anchor="end">-19.04%</text>
+    <text x="944.00" y="584.00" fill="#87522a" font-weight="600" font-size="16" text-anchor="start">Model 8</text>
+    <text x="1086.00" y="584.00" fill="#87522a" font-weight="700" font-size="17" text-anchor="end">-30.50%</text>
+    <text x="944.00" y="616.00" fill="#4e648e" font-weight="600" font-size="16" text-anchor="start">QQQ</text>
+    <text x="1086.00" y="616.00" fill="#4e648e" font-weight="700" font-size="17" text-anchor="end">-19.91%</text>
+  </g>
+</svg>
